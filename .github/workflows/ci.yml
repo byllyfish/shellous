@@ -9,8 +9,8 @@ on:
   pull_request:
     branches: [ "main" ]
   schedule:
-    # Every day at 2:02.
-    - cron: '2 2 * * *'
+    # Every day at 1:37.
+    - cron: '37 1 * * *'
 
 permissions:
   contents: read
@@ -69,7 +69,7 @@ jobs:
         # Run coverage.
         coverage run --source shellous -m pytest --log-cli-level=DEBUG
     - name: Upload Code Coverage (Linux and MacOS)
-      if: (matrix.os == 'ubuntu-24.04' || matrix.os == 'macos-26')
+      if: (matrix.os == 'ubuntu-26.04' || matrix.os == 'macos-26')
       uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
       with:
         token: ${{ secrets.SHELLOUS_CODECOV_TOKEN }}
