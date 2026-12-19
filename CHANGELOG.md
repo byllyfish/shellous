@@ -1,6 +1,13 @@
 Shellous Change Log
 ===================
 
+NEXT
+------
+
+- [LATERAL] Update development dependencies and github actions.
+- [LATERAL] Update CI build actions.
+- [LATERAL] Fix one pyright warning, and improve reliability of some CI tests.
+
 0.42.0
 ------
 
